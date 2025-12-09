@@ -176,7 +176,7 @@ h3,
 h4,
 h5 {
     font-family: var(--font-heading);
-    font-weight: true;
+    font-weight: 700;
     line-height: 1.15;
     margin-bottom: var(--spacing-sm);
     margin-top: var(--spacing-xl);
