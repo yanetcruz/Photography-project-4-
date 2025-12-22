@@ -28,7 +28,7 @@
 .bg-accent { background: var(--accent-color); color: var(--button-text-color); }
 
 /* Specific section variants (override if needed) */
-.section-header { color:var(--primary-color); background: var(--primary-bg); }
+.section-header { color:var(--Secondary-color); background: var(--primary-bg); }
 .section-intro { color:var(--primary-color); background: var(--primary-bg); }
 .section-features { color:var(--secondary-color); background: var(--secondary-bg); }
 .section-typography { color:var(--primary-color); background: var(--primary-bg); }

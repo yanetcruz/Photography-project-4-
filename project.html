@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
+    <title>Guide</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/vendor/glightbox.min.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="topbar">
+            <a href="/" class="logo">Projects</a>
+            <button type="button" class="menu-button" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <nav aria-label="Primary">
+            <ul id="menu" class="menu">
+                <li><a href="project.html" aria-curruent="Page">Projects</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <div class="project-header">
+            <h1>Projects</h1>
+            <p class="project-intro">A collection of precious memories</p>
+        </div>
+        <section class="projects">
+            <div class="project-grid">
+                <div class="project-item">
+                    <a href="gallery.html">
+                        <img src="images /long/251018-AyD-44.jpg" alt="Timeless Moments">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Timeless Moments</h3>
+                                <p>Wedding Photography</p>
+                                <span class="view-project">View Project →</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-item">
+                    <a href="gallery.html">
+                        <img src="images /long/251102-AyY-39.jpg" alt="Pure Love">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Pure Love</h3>
+                                <p>Engagement Session</p>
+                                <span class="view-project">View Project →</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-item">
+                    <a href="gallery.html">
+                        <img src="images /long/251103-AyM-10.jpg" alt="Cherished Forever">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Cherished Forever</h3>
+                                <p>Portrait Series</p>
+                                <span class="view-project">View Project →</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-item">
+                    <a href="gallery.html">
+                        <img src="images /long/251107-KyA-51.png" alt="Eternal Love">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Eternal Love</h3>
+                                <p>Couples Photography</p>
+                                <span class="view-project">View Project →</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2025 Made by Yanet De La Cruz | All Rights Reserved</p>
+    </footer>
+
+    <!-- Leave this as the last thing before the closing /body tag -->
+    <!-- jQuery via CDN with modern dynamic fallback -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+    <script>
+        if (!window.jQuery) {
+            const fallback = document.createElement('script');
+            fallback.src = 'js/vendor/jquery-3.7.1.min.js';
+            fallback.defer = true;
+            document.head.appendChild(fallback);
+        }
+    </script>
+    <script src="js/vendor/glightbox.min.js"></script>
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

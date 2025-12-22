@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GLightbox Test</title>
+    <link rel="stylesheet" href="css/vendor/glightbox.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .test-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        img {
+            width: 100%;
+            height: auto;
+        }
+        .debug-box {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f0f0f0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>GLightbox Test Page</h1>
+    <p>Click on an image to test if GLightbox is working with arrows.</p>
+    <div class="test-gallery">
+        <a href="images /square/251018-AyD-3.jpg" class="glightbox" data-gallery="test">
+            <img src="images /thumbnails/251018-AyD-3.jpg" alt="Test 1">
+        </a>
+        <a href="images /square/251025-NyM-45.jpg" class="glightbox" data-gallery="test">
+            <img src="images /thumbnails/251025-NyM-45.jpg" alt="Test 2">
+        </a>
+    </div>
+
+    <div class="debug-box">
+        <h2>Debug Info:</h2>
+        <p id="status">Checking GLightbox...</p>
+    </div>
+
+    <script src="js/vendor/glightbox.min.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const statusEl = document.getElementById('status');
+        
+        // Check if GLightbox loaded
+        if (typeof GLightbox !== 'undefined') {
+          statusEl.innerHTML = '✅ GLightbox library loaded successfully!';
+          
+          // Initialize GLightbox
+          const lightbox = GLightbox({
+            selector: '.glightbox',
+            keyboardNavigation: true,
+            arrows: true,
+            loop: true
+          });
+          
+          statusEl.innerHTML += '<br>✅ GLightbox initialized with arrows enabled!';
+          statusEl.innerHTML += '<br><strong>Click an image - you should see left/right arrows!</strong>';
+        } else {
+          statusEl.innerHTML = '❌ GLightbox library NOT loaded. Check the file path.';
+          statusEl.style.color = 'red';
+        }
+      });
+    </script>
+</body>
+</html>

@@ -3,10 +3,10 @@ NAVIGATION
 ======================*/
 
 :root {
-  --clr-nav: var(--link-color);
-  --clr-nav-hover: var(--link-hover-color);
+  --clr-nav: #ffffff;
+  --clr-nav-hover: #333333;
   --clr-nav-hover-bg: #ffffff;
-  --clr-nav-background: var(--headerFooter-bg);
+  --clr-nav-background: #333333;
   /* These change the easing of transitions, used on menu button */
   --ease-standard: cubic-bezier(0.25, 0.1, 0.25, 1);/* ease in and out */
   --ease-in: cubic-bezier(0.42, 0, 1, 1);/* ease in */
@@ -172,13 +172,13 @@ nav {
     border-radius: 6px;
     text-align: center;
     transition: 
-      background 180ms var(--ease-standard),
+      background 180ms var(--ease-standard)
       color 180ms var(--ease-standard);
   }
 
-  .menu a:hover,
-  .menu a:focus-visible {
-    background: var(--clr-nav-hover-bg);
-    color: var(--clr-nav-hover);
-  }
+.menu a:hover,
+.menu a:focus-visible {
+  background: var(--clr-nav-hover-bg);
+  color: var(--clr-nav-hover);
 }
+  }

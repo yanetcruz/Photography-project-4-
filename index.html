@@ -6,36 +6,151 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
         content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
-    <title> Home | Photograph Tips &amp; Portfolio </title>
+    <title> Home | Photograph Portfolio &amp; Projects</title>
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/nav.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/vendor/glightbox.min.css">
+
 </head>
 
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main">content</a>
     <header class="site-header">
         <div class="topbar">
-            <a href="/" class="logo">Photograph Tips &amp; Portfolio</a>
+            <div class="logo">Photograph Portfolio &amp; Projects</div>
             <button type="button" class="menu-button" aria-controls="menu" aria-expanded="false" aria-label="Menu">
                 <span></span><span></span><span></span>
             </button>
         </div>
-
-        <nav aria-label="Primary">
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
             <ul id="menu" class="menu">
-                <li><a href="guide.html">Guide</a></li>
+                <li><a href="project.html">Project</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
         </nav>
     </header>
-
     <main id="main">
-        <h1>Homepage</h1>
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Yanet's portafolio</h1>
+                <p class="hero-subtitle">Capturing Life's Most Beautiful Moments</p>
+                <a href="project.html" class="cta-button">View photos</a>
+            </div>
+        </section>
+
+        <section class="intro-section">
+            <h2>Welcome</h2>
+            <p>Welcome! I’m Yanet. Born and raised in the heart of Mexico, I grew up surrounded by a vibrant culture
+                rich in color, tradition, and storytelling.
+
+                My journey behind the lens began unexpectedly, inspired by a close friend whose photos captured the
+                world in a way I hadn't seen before. That spark turned into a passion, and I soon discovered that
+                photography is more than just images—it's about Happy time. This site is a curated collection of the
+                moments I’ve fallen in love with along the way: the quiet glances, the joyous celebrations, and the
+                timeless grace of life unfolding. I invite you to explore these stories with me.</p>
+        </section>
+
+        <section class="featured-images">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-item">
+                    <a 
+                        href="images /square2/251018-AyD-100.jpg"
+                        class="glightbox"
+                        data-gallery="featured"
+                        data-type="image"
+                        data-title="Timeless Grace"
+                        data-description="A moment of pure elegance captured forever"
+                        aria-label="Open larger view: Timeless Grace"
+                    >
+                        <img src="images /square2/251018-AyD-100.jpg" alt="Timeless Grace" loading="lazy">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Timeless Grace</h3>
+                                <p>Click to view larger</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-item">
+                    <a 
+                        href="images /square2/251018-AyD-95.jpg"
+                        class="glightbox"
+                        data-gallery="featured"
+                        data-type="image"
+                        data-title="Radiant Moments"
+                        data-description="Capturing the glow of happiness"
+                        aria-label="Open larger view: Radiant Moments"
+                    >
+                        <img src="images /square2/251018-AyD-95.jpg" alt="Radiant Moments" loading="lazy">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Radiant Moments</h3>
+                                <p>Click to view larger</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-item">
+                    <a 
+                        href="images /square2/251102-AyY-47.jpg"
+                        class="glightbox"
+                        data-gallery="featured"
+                        data-type="image"
+                        data-title="Pure Elegance"
+                        data-description="Beauty in its simplest form"
+                        aria-label="Open larger view: Pure Elegance"
+                    >
+                        <img src="images /square2/251102-AyY-47.jpg" alt="Pure Elegance" loading="lazy">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Pure Elegance</h3>
+                                <p>Click to view larger</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-item">
+                    <a 
+                        href="images /square2/251102-AyY-95.jpg"
+                        class="glightbox"
+                        data-gallery="featured"
+                        data-type="image"
+                        data-title="Eternal Beauty"
+                        data-description="A timeless treasure"
+                        aria-label="Open larger view: Eternal Beauty"
+                    >
+                        <img src="images /square2/251102-AyY-95.jpg" alt="Eternal Beauty" loading="lazy">
+                        <div class="overlay">
+                            <div class="overlay-content">
+                                <h3>Eternal Beauty</h3>
+                                <p>Click to view larger</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="view-more">
+                <a href="gallery.html" class="btn-secondary">View Full Gallery</a>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-overlay"></div>
+            <div class="cta-content">
+                <h2>Let's Create Happy Moments together</h2>
+                <a href="about.html" class="cta-button">About Me</a>
+            </div>
+        </section>
     </main>
     <footer class="site-footer">
-        <!-- add site-wide footer content here -->
+        <p>&copy; 2025 Made by Yanet De La Cruz | All Rights Reserved</p>
     </footer>
 
     <!-- Leave this as the last thing before the closing /body tag -->
@@ -49,6 +164,19 @@
             fallback.defer = true;
             document.head.appendChild(fallback);
         }
+    </script>
+    <script src="js/vendor/glightbox.min.js"></script>
+    <script>
+      // Initialize GLightbox for homepage
+      document.addEventListener('DOMContentLoaded', function() {
+        const lightbox = GLightbox({
+          selector: '.glightbox',
+          keyboardNavigation: true,
+          arrows: true,
+          loop: true,
+          touchNavigation: true
+        });
+      });
     </script>
     <script src="js/main.js" defer></script>
 </body>

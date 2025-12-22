@@ -10,13 +10,14 @@
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/nav.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/vendor/glightbox.min.css">
 </head>
 
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="topbar">
-            <a href="/" class="logo">NYC Landmarks</a>
+            <a href="/" class="logo">About</a>
             <button type="button" class="menu-button" aria-controls="menu" aria-expanded="false" aria-label="Menu">
                 <span></span><span></span><span></span>
             </button>
@@ -24,7 +25,7 @@
 
         <nav aria-label="Primary">
             <ul id="menu" class="menu">
-                <li><a href="guide.html">Guide</a></li>
+                <li><a href="project.html">Projects</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
                 <li><a href="about.html" aria-curruent="Page">About</a></li>
             </ul>
@@ -32,10 +33,22 @@
     </header>
 
     <main id="main">
-        <h1>About</h1>
+        <h1>About Me</h1>
+
+        <section class="about-section">
+            <div class="about-container">
+                <div class="about-text">
+                    <h2>Hi, I'm Yanet</h2>
+                    <p>Welcome! I’m Yanet. Born and raised in the heart of Mexico, I grew up surrounded by a vibrant culture rich in color, tradition, and storytelling. My journey behind the lens began unexpectedly, inspired by a close friend whose photos captured the world in a way I hadn't seen before. That spark turned into a passion, and I soon discovered that photography is more than just images—it's about Happy time. This site is a curated collection of the moments I’ve fallen in love with along the way: the quiet glances, the joyous celebrations, and the timeless grace of life unfolding. I invite you to explore these stories with me.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images /square2/2.JPEG" alt="Yanet - Photographer">
+                </div>
+            </div>
+        </section>
     </main>
     <footer class="site-footer">
-        <!-- add site-wide footer content here -->
+        <p>&copy; 2025 Made by Yanet De La Cruz | All Rights Reserved</p>
     </footer>
 
     <!-- Leave this as the last thing before the closing /body tag -->
@@ -50,6 +63,7 @@
             document.head.appendChild(fallback);
         }
     </script>
+    <script src="js/vendor/glightbox.min.js"></script>
     <script src="js/main.js" defer></script>
 </body>
 
